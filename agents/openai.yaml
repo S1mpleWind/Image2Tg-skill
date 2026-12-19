@@ -1,0 +1,4 @@
+interface:
+  display_name: "六线谱截图转 TG"
+  short_description: "从六线谱截图还原音符、节奏与演奏技法，生成并验证可编辑的 TG 谱文件"
+  default_prompt: "使用 $screenshot-to-tg 将我提供的六线谱截图转成 .tg，核对节奏与技法，并注明不确定位置。"
